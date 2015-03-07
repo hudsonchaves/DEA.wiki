@@ -1,0 +1,3 @@
+#### Introdução
+
+A escassez de recursos na economia torna importante a avaliação de eficiência e produtividade nas organizações públicas e privadas. Para tanto, diversos estudos tem utilizado o método DEA em análises de eficiência relativa. Os resultados da aplicação do método fornecem vários indicadores úteis para a melhoria da gestão, tais como a produção de escores de eficiência relativa, a identificação de pontos de ineficiência e as mudanças necessárias no uso de insumos e a identificação das unidades produtivas que servem de referência (*benchmark*) para as demais, que podem ser chamadas de melhores práticas. 
