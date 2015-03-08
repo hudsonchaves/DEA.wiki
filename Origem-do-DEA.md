@@ -44,3 +44,9 @@ Para avaliar a performance, poderíamos usar uma função custo. Ela mostra por 
 O excesso de custo da firma é a distância vertical entre o nível de custo atual da firma e o custo mínimo necessário. Esta é uma medida de ineficiência. A ineficiência relativa poderia ser medida por:
 
 ![equation](https://cloud.githubusercontent.com/assets/7033078/6546629/bfcfbf34-c599-11e4-9a6e-4eb835d233c1.png)
+
+Vimos que se conhecemos o comportamento atual da firma, aqui representado por seu produto e custo, e se temos um modelo apropriado da performance ideal, aqui representado por uma função custo, podemos facilmente fazer uma avaliação da performance. Poderíamos chamar isto de *avaliação ideal e racional*. Ela é racional no sentido de que especificamos a preferência (reduzir o custo) e possibilidades (dado pela função custo) e buscamos a melhor maneira de alcançar o objetivo. Esta é uma avaliação ideal de eficiência no sentido de que temos todas as informações relevantes em mãos. 
+
+De uma perspectiva microeconômica, a performance de uma fima é refletida em sua habilidade em escolher os melhores meios (alternativas) para alcançar seus objetivos (preferências)
+
+![rationalideal](https://cloud.githubusercontent.com/assets/7033078/6546672/1afa2614-c59b-11e4-9f16-0da98f797471.png)
