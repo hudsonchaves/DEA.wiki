@@ -47,6 +47,6 @@ O excesso de custo da firma é a distância vertical entre o nível de custo atu
 
 Vimos que se conhecemos o comportamento atual da firma, aqui representado por seu produto e custo, e se temos um modelo apropriado da performance ideal, aqui representado por uma função custo, podemos facilmente fazer uma avaliação da performance. Poderíamos chamar isto de *avaliação ideal e racional*. Ela é racional no sentido de que especificamos a preferência (reduzir o custo) e possibilidades (dado pela função custo) e buscamos a melhor maneira de alcançar o objetivo. Esta é uma avaliação ideal de eficiência no sentido de que temos todas as informações relevantes em mãos. 
 
-De uma perspectiva microeconômica, a performance de uma fima é refletida em sua habilidade em escolher os melhores meios (alternativas) para alcançar seus objetivos (preferências)
+De uma perspectiva microeconômica, a performance de uma fima é refletida em sua habilidade em escolher os melhores meios (alternativas) para alcançar seus objetivos (preferências). Na figura 1.2 temos uma ilustração. As alternativas viáveis são dadas pela tecnologia T, aqui ilustrada pela curva de isoquanta. Por definição a isoquanta mostra a maior quantidade de produção possível para dados insumos. As preferências são dadas por uma função de utilidade U(.) que aqui é representada pela curva linear de indiferença. As curvas de indiferença mostram as combinações de produtos que são igualmente boas. 
 
 ![rationalideal](https://cloud.githubusercontent.com/assets/7033078/6546672/1afa2614-c59b-11e4-9f16-0da98f797471.png)
