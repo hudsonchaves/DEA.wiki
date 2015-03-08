@@ -20,3 +20,15 @@ Em termos mais gerais, os objetivos de *benchmarking* podem estar relacionados a
 
 O objetivo da maioria de estudos de *benchmarking* é aprender ou obter *insight*. Este é certamente o caso em estudos científicos onde pesquisadores examinam a eficiência relativa de firmas em uma indústria ou o impacto de alguma medida política sobre a performance da indústria. 
 Frequentemente, este é também o objetivo em aplicações na indústria. Quando várias firmas comparam sua performance o objetivo oficial é frequentemente suportar a aprendizagem e melhoria de eficiência dos indivíduos. Firmas estão interessadas em saber quão bem elas estão comparadas às outras e de quais elas podem aprender. A abordagem não paramétrica (Data Envelopment Analysis - DEA) que comentaremos nesta wiki fornece informações importantes para este tipo de análise. Por exemplo, mudar a escala de operação ou o mix de recursos usados se a escala ou eficiência está baixa. 
+
+#### COORDENAÇÃO
+
+Em alguns estudos, os objetivos de *benchmarking* está na alocação de tarefas e possivelmente a reestruturação de firmas ou indústria. Tais estudos podem facilitar a coordenação, isto é, garantir que as firmas corretas estão produzindo os produtos certos nem tempo e lugar adequados. A coordenação está no coração da teoria microeconômica e ciência de gestão. 
+
+Em firmas e industrias, *benchmark*, competição e sistema de licitação são extensivamente usados para coordenar operações em performance e custos ótimos. A sede de um banco, por exemplo, pode definir uma operação como de referência não apenas para motivar gestores locais, mas também para alocar recursos e pessoal de acordo com seus lucros. 
+
+#### MOTIVAÇÃO
+
+Outra aplicação de *benchmarking* é facilitar a prestação de incentivos. Ao estabelecer o desempenho de um empregado, um gerente ou uma firma mais precisamente, é possível direcionar melhor os incentivos. 
+
+A assimetria de informação existente antes de assinar um contrato com um funcionário ou problema de seleção adversa é um problema que pode levar a custos elevados (custo perdido com a contratação de um funcionário errado). Ainda, depois da assinatura do contrato o problema de risco moral aumenta na medida que o principal não consegue monitorar se o agente está alinhado aos seus objetivos. A análise de *benchmarking* pode limitar qualquer um destes problemas. A seleção adversa pode ser minimizada através da extração de informação do tipo de agente dado comportamento de agentes similares anteriormente. O risco moral pode ser limitado por meio de modelos de avaliação relativa de desempenho, isto é, ao anunciar antecipadamente que o salário do próximo período dependerá do resultado de um estudo de *benchmarking* a ser feito posteriormente. 
