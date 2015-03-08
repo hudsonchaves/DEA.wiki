@@ -62,3 +62,6 @@ KPIs são usados por fimas, acionistas, agências reguladoras, pesquisadores e o
 Como os exemplos ilustrados, os KPIs são frequentemente uma razão de output e input. Para ver como isto trabalha, assuma que nossa firma apenas usa um input para produzir um output. Se temos dados destas variáveis de várias firmas, podemos usá-los para determinar quem está melhor. Podemos simplesmente comparar o que é muitas vezes chamado de produtividade, isto é, output por input. Na figura 3 colocamos uma combinação de input-output para cada firma em um gráfico simples. 
 
 ![input_output_combinations](https://cloud.githubusercontent.com/assets/7033078/6546930/7a519ba6-c5a5-11e4-8c38-2a62ab5ddda8.png)
+
+
+A firma com a maior produtividade é a que tem maior razão output por input e este nível de produtividade da firma é mostrado como a inclinação da linha tracejada na figura. Podemos comparar outras firmas a esta especial firma por meio da comparação das outras firmas em relação a linha tracejada. 
