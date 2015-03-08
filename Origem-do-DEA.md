@@ -38,3 +38,9 @@ A assimetria de informação existente antes de assinar um contrato com um funci
 Para ver algumas das dificuldades de *benchmarking*, começaremos com um exemplo simples. Quando olhamos para uma firma ou organização, pública ou privada, estamos interessados em saber quão bem ela está. Uma maneira de fazer isso é através do gráfico abaixo. Aqui, temos uma firma que tem produzido certa quantidade de produtos por meio de custos como indicado no gráfico (Custo x Produto). Essa perfomance é boa?
 
 ![Imagem](https://cloud.githubusercontent.com/assets/7033078/6546584/d52c2036-c597-11e4-9538-d78a486a06dd.png)
+
+Para avaliar a performance, poderíamos usar uma função custo. Ela mostra por definição o menor custo possível para produzir diferentes quantidades de um produto. Se a função custo desta firma é como a ilustrada na figura 1.1, podemos dizer que a firma é ineficiente. É possível produzir a mesma quantidade de produto com menor custo, mais produto com o mesmo custo ou alguma combinação.
+
+O excesso de custo da firma é a distância vertical entre o nível de custo atual da firma e o custo mínimo necessário. Esta é uma medida de ineficiência. A ineficiência relativa poderia ser medida por:
+
+![img]http://www.sciweavers.org/tex2img.php?eq=Inefici%C3%AAncia%20%3D%20%20%5Cfrac%7BCusto%20Atual%20-%20Custo%20M%C3%ADnimo%7D%7BCusto%20Atual%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0[/img]
