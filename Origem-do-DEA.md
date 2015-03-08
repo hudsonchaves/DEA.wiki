@@ -43,4 +43,4 @@ Para avaliar a performance, poderíamos usar uma função custo. Ela mostra por 
 
 O excesso de custo da firma é a distância vertical entre o nível de custo atual da firma e o custo mínimo necessário. Esta é uma medida de ineficiência. A ineficiência relativa poderia ser medida por:
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=Ineficiencia%20%3D%20%20%5Cfrac%7BCusto%20Atual%20-%20Custo%20M%C3%ADnimo%7D%7BCusto%20Atual%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+![equation](https://cloud.githubusercontent.com/assets/7033078/6546629/bfcfbf34-c599-11e4-9a6e-4eb835d233c1.png)
