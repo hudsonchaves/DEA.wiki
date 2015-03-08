@@ -1,10 +1,10 @@
-#### Introdução
+### INTRODUÇÃO
 
 A escassez de recursos na economia torna importante a avaliação de eficiência e produtividade nas organizações públicas e privadas. Para tanto, diversos estudos tem utilizado o método DEA em análises de eficiência relativa. Os resultados da aplicação do método fornecem vários indicadores úteis para a melhoria da gestão, tais como a produção de escores de eficiência relativa, a identificação de pontos de ineficiência e as mudanças necessárias no uso de insumos e a identificação das unidades produtivas que servem de referência (*benchmark*) para as demais, que podem ser chamadas de melhores práticas. 
 
 O modelo DEA foi criado por Charnes, Cooper e Rhodes (1978), sendo posteriormente estendido por uma série de autores, destacando-se a contribuição de Banker, Charnes e Cooper (1984). O modelo utiliza técnicas como programação matemática, que pode lidar com um grande número de variáveis e restrições. 
 
-### Porquê *benchmark*
+### PORQUÊ *benchmark*
 
 Avaliação de performance relativa ou *benchmarking* é a comparação sistemática da performance de uma firma contra outras firmas. Mais geralmente, ela é a comparação de entidades de produção. A ideia é que comparamos entidades que transformam o mesmo tipo de recurso no mesmo tipo de produto e serviço. A entidade de produção pode ser uma firma, organização, divisão da firma, indústrias, projetos, unidades tomadoras de decisão (do inglês, *decision making units*) ou indivíduos. 
 
@@ -16,4 +16,4 @@ Por último, *benchmarking* pode ser usado para fazer comparações dinâmicas, 
 
 Em termos mais gerais, os objetivos de *benchmarking* podem estar relacionados a uma ou mais das questões básicas em qualquer sistema econômico, ou seja, a aprendizagem, coordenação e motivação. Ou usando a terminologia contábil, *benchmarking* pode ser usado para facilitar a tomada de decisão (aprendizagem e coordenação) e controle (motivação). Embora a avaliação de performance tenha argumentos de todas as três categorias, o desenho e execução do modelo frequentemente revela a importância associada a cada categoria. 
 
-###### Aprendizagem
+#### APRENDIZAGEM
