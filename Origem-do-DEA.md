@@ -65,3 +65,5 @@ Como os exemplos ilustrados, os KPIs são frequentemente uma razão de output e 
 
 
 A firma com a maior produtividade é a que tem maior razão output por input e este nível de produtividade da firma é mostrado como a inclinação da linha tracejada na figura. Podemos comparar outras firmas a esta especial firma por meio da comparação das outras firmas em relação a linha tracejada. 
+
+É importante observar que o tradicional uso dos KPIs são baseado sobre algumas hipóteses implícitas.  Primeiro, quando comparamos uma firma com output pequeno a uma fima com output grande por meio da análise da relação entre a produtividade de cada uma, implicitamente assumimos que podemos balancear input e output em uma forma linear. Isto é, assumimos retornos constante de escala. 
