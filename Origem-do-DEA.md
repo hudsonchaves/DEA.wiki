@@ -32,3 +32,7 @@ Em firmas e industrias, *benchmark*, competição e sistema de licitação são 
 Outra aplicação de *benchmarking* é facilitar a prestação de incentivos. Ao estabelecer o desempenho de um empregado, um gerente ou uma firma mais precisamente, é possível direcionar melhor os incentivos. 
 
 A assimetria de informação existente antes de assinar um contrato com um funcionário ou problema de seleção adversa é um problema que pode levar a custos elevados (custo perdido com a contratação de um funcionário errado). Ainda, depois da assinatura do contrato o problema de risco moral aumenta na medida que o principal não consegue monitorar se o agente está alinhado aos seus objetivos. A análise de *benchmarking* pode limitar qualquer um destes problemas. A seleção adversa pode ser minimizada através da extração de informação do tipo de agente dado comportamento de agentes similares anteriormente. O risco moral pode ser limitado por meio de modelos de avaliação relativa de desempenho, isto é, ao anunciar antecipadamente que o salário do próximo período dependerá do resultado de um estudo de *benchmarking* a ser feito posteriormente. 
+
+### Avaliações ideais
+
+Para ver algumas das dificuldades de *benchmarking*, começaremos com um exemplo simples. Quando olhamos para uma firma ou organização, pública ou privada, estamos interessados em saber quão bem ela está. Uma maneira de fazer isso é através do gráfico abaixo. Aqui, temos uma firma que tem produzido certa quantidade de produtos por meio de custos como indicado no gráfico (Custo x Produto). Essa perfomance é boa?
