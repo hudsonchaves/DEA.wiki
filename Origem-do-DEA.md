@@ -36,3 +36,5 @@ A assimetria de informação existente antes de assinar um contrato com um funci
 ### Avaliações ideais
 
 Para ver algumas das dificuldades de *benchmarking*, começaremos com um exemplo simples. Quando olhamos para uma firma ou organização, pública ou privada, estamos interessados em saber quão bem ela está. Uma maneira de fazer isso é através do gráfico abaixo. Aqui, temos uma firma que tem produzido certa quantidade de produtos por meio de custos como indicado no gráfico (Custo x Produto). Essa perfomance é boa?
+
+![Imagem](https://cloud.githubusercontent.com/assets/7033078/6546584/d52c2036-c597-11e4-9538-d78a486a06dd.png)
