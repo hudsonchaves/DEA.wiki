@@ -66,6 +66,12 @@ Como os exemplos ilustrados, os KPIs são frequentemente uma razão de output e 
 
 A firma com a maior produtividade é a que tem maior razão output por input e este nível de produtividade da firma é mostrado como a inclinação da linha tracejada na figura. Podemos comparar outras firmas a esta especial firma por meio da comparação das outras firmas em relação a linha tracejada. 
 
-É importante observar que o tradicional uso dos KPIs são baseado sobre algumas hipóteses implícitas.  Primeiro, quando comparamos uma firma com output pequeno a uma fima com output grande por meio da análise da relação entre a produtividade de cada uma, implicitamente assumimos que podemos balancear input e output em uma forma linear. Isto é, assumimos retornos constante de escala. 
+É importante observar que o tradicional uso dos KPIs é baseado sobre algumas hipóteses implícitas.  Primeiro, quando comparamos uma firma com output pequeno com uma fima com output grande por meio da análise da relação entre a produtividade de cada uma (equação 2), implicitamente assumimos que é possível balancear input e output linearmente. Isto é, assumimos retornos constante de escala. 
 
 ![equation_2](https://cloud.githubusercontent.com/assets/7033078/6548025/62713968-c5ca-11e4-917b-ebcff2863066.png)
+
+Assim, mesmo neste simples e introdutório exemplo, nossa comparação depende de algumas hipóteses. Se assumimos retornos decrescentes ou crescentes de escala, nossa comparação pode acabar de forma diferente.
+
+Uma segunda limitação da abordagem de KPIs é que ela tipicamente envolve apenas avaliação parcial. Um KPI pode não refletir totalmente o objetivo de uma firma. Podemos ter múltiplos inputs e formar várias razões de output-input como abaixo. Podemos por exemplo, estar interessados no output por unidade de trabalho e o output por unidade de capital usados no processo produtivo. Assim, poderíamos ter dois KPIs como na figura abaixo. O problema agora é que os KPIs podem não identificar a mesma firma como a mais produtiva. A firma 2 tem alto ouput por unidade de trabalho, mas baixo output por unidade de capital e a firma 3 tem alta produtividade de capital, mas baixa produtividade do trabalho. É claro que poderíamos então dizer que a firma 1 deve se esforçar para ter a produtividade do trabalho da firma 1 e a produtividade do capital da firma 3. Em muitos casos, contudo, esta ideia não é viável uma vez que existirão algum efeito substituição entre trabalho e capital. 
+
+Uma terceira e mais intrigante limitação da abordagem de indicadores simples é conhecida como Paradoxo de Fox que mostra que mesmo se uma firma tem valores maiores para todos os seus KPIs, ela pode ter produtividade menor que outra firma. Para ilustrar isso considere duas firmas na tabela 1.1
