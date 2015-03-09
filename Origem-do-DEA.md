@@ -106,3 +106,4 @@ Uma segunda hipótese comum é que se duas combinações de input-output são pr
 
 Quando olhamos KPIs, comparamos uma firma com a melhor fima. Com uma tecnologia estimada, comparamos uma firma com o que é viável dado o conjunto tecnológico, isto é, compararemos ela ao limite ou fronteira do conjunto tecnológico. É possível ver na figura 1.6 que a fronteira do conjunto tecnológico é determinado pelas firmas 1,3 e 6. Portanto, comparamos qualquer combinação de input-output no conjunto tecnológico com uma mistura ou combinação convexa dessas firmas. 
 
+Considere por exemplo a firma 2. Vimos que sua combinação de input-ouput é um ponto interior ao conjunto tecnológico e é possível produzir *y<sub>2</sub>* apenas usando o input *x2* 
