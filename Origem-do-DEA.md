@@ -79,3 +79,13 @@ Uma terceira e mais intrigante limitação da abordagem de indicadores simples �
 ![table](https://cloud.githubusercontent.com/assets/7033078/6548109/03257da4-c5cd-11e4-93b3-458d89e27675.png)
 
 Aqui, consideramos duas firmas servindo pacientes que usam cura ou cuidados (preventivos). A firma 1 forcece cura a 20 pacientes ao custo de 10. Seu custo por unidade de cura, Cure UC, é portanto 10/20=0,50. Similarmente, a firma 1 tem fornecido cuidados a 40 pacientes ao custo de 10. No total, ela atendeu 60 pacientes ao custo de 20. A interpretação dos números para a firma 2 é similar. Vimos que os custos por unidade, UC, é menor na firma 1 tanto para cura e cuidados. Ainda, o custo total por unidade é maior do que na firma 2. A razão é que a firma 2 confia mais no tratamento com menor custo relativo (cuidado e não cura).
+
+### TECNOLOGIA E EFICIÊNCIA
+
+Quando comparamos combinações de input-ouput entre várias firmas na figura 1.3, assumimos implicitamente que podemos arbitrariamente dimensionar input e output para cima e baixo, isto é, assumimos retornos constantes de escala. Agora, relaxaremos esta hipótese. Olharemos para uma definição alternativa de eficiência (E) com a mesma interpretação, mas sem esta hipótese de escala. 
+
+Definiremos eficiência de input para uma combinação input-output cujo menor fator E pelo qual podemos multiplicar o input *x* de modo que *Ex* pode ainda produzir o output *y*. Se usamos um montante menor de input do que *Ex*, seria impossível produzir *y*. Assim:
+
+![equation_3](https://cloud.githubusercontent.com/assets/7033078/6548535/1c4e818c-c5db-11e4-8853-9daf9b0d0f34.png)
+
+Outra maneira de olhar em *E* é dizer que ainda é possível economizar (1-*E*)*x* do input e ainda produzir a mesma quantidade de output, *y*.
