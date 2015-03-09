@@ -110,4 +110,6 @@ Considere por exemplo a firma 2. Vimos que sua combinação de input-ouput é um
 
 ![equation_5](https://cloud.githubusercontent.com/assets/7033078/6548734/73941dd4-c5e1-11e4-87e8-466544a3be2f.png)
 
-e temos *x<sup>*</sup><sub>2</sub> = Ex<sub>2</sub>*.
+e temos *x<sup>*</sup><sub>2</sub> = Ex<sub>2</sub>*. Quando comparamos a firma 2 com o limite, realmente comparamos ela com uma combinação convexa das firmas 1 e 3. Note também que a eficiência medida aqui é similar à eficiência calculada em relação à figura 1.1
+
+A única diferença é que agora usamos uma tecnologia estimada ao contrário de uma que foi dada antecipadamente por meio de uma função custo. 
