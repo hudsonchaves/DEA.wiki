@@ -89,3 +89,20 @@ Definiremos eficiência de input para uma combinação input-output cujo menor f
 ![equation_3](https://cloud.githubusercontent.com/assets/7033078/6548535/1c4e818c-c5db-11e4-8853-9daf9b0d0f34.png)
 
 Outra maneira de olhar em *E* é dizer que ainda é possível economizar (1-*E*)*x* do input e ainda produzir a mesma quantidade de output, *y*.
+
+Para determinar se ou não um input pode produzir um output é preciso conhecimento de tecnologia. Para este propósito, introduzimos o **conjunto tecnológico** que é o conjunto de combinações de input e output tal que o input pode produzir o output.
+
+![equation_4](https://cloud.githubusercontent.com/assets/7033078/6548590/99f29406-c5dc-11e4-9d94-32b1b1eab145.png)
+
+A principal questão em *benchmarking* é estimar qual é o conjunto tecnológico de várias firmas. Se não há nenhum ruido nos dados, então o conjunto tecnológico consiste, no mínimo, de nossas observações de combinações de input-ouput para as firmas observadas; o que elas tinham produzido é viável que o conjunto tecnológico produza novamente. O menor conjunto de tecnologia que contem todas as observações é precisamente o conjunto de todas as observações. Mas este não é uma tecnologia interessante para posterior análise dado que novas observações podem trazer um novo ponto ou elemento ao conjunto e assim, alterá-lo. Queremos um conjunto tecnológico a partir das observações de tal modo que nem todas as novas observações poderiam nos levar a expandi-lo. Para cumprir isso, vamos fazer hipóteses sobre o conjunto tecnológico. 
+
+Nossa primeira hipótese é que podemos dispensar quaisquer inputs e outpus extras: se uma combinação de input-output é uma produção viável para uma firma, então qualquer input-output onde o input é maior e o output é menor é também uma produção viável, isto é, está também no conjunto tecnológico. Chamamos esta hipótese de *free disposability*. A partir de conjunto de informações numeradas de 1 a 6, o resultante *free disposability* conjunto tecnológico é a área pontilhada mostrada na figura 1.5
+
+![input_output_freedisposability](https://cloud.githubusercontent.com/assets/7033078/6548665/4f4e8f9c-c5df-11e4-905f-5cba7ee05db8.png)
+
+Uma segunda hipótese comum é que se duas combinações de input-output são produções viáveis, então qualquer mistura dos dois é também uma produção viável. Uma mistura de duas combinações de input-output é chamada de combinação convexa e chamamos de hipótese de convexidade ou dizemos que o conjunto tecnológico é convexo. Se assumimos tanto convexidade e *free disposability* e temos as 6 observações da figura 1.5, o conjunto tecnológico será como na figura 1.6
+
+![input_output_freedisposability_convex](https://cloud.githubusercontent.com/assets/7033078/6548686/ce8c1c84-c5df-11e4-921b-6b258fc85002.png)
+
+Quando olhamos KPIs, comparamos uma firma com a melhor fima. Com uma tecnologia estimada, comparamos uma firma com o que é viável dado o conjunto tecnológico, isto é, compararemos ela ao limite ou fronteira do conjunto tecnológico. É possível ver na figura 1.6 que a fronteira do conjunto tecnológico é determinado pelas firmas 1,3 e 6. Portanto, comparamos qualquer combinação de input-output no conjunto tecnológico com uma mistura ou combinação convexa dessas firmas. 
+
