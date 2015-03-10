@@ -111,3 +111,24 @@ Considere por exemplo a firma 2. Vimos que sua combinação de input-ouput é um
 e temos *x<sup>*</sup><sub>2</sub> = Ex<sub>2</sub>*. Quando comparamos a firma 2 com o limite, realmente comparamos ela com uma combinação convexa das firmas 1 e 3. Note também que a eficiência medida aqui é similar à eficiência calculada em relação à figura 1.1
 
 A única diferença é que agora usamos uma tecnologia estimada ao contrário de uma que foi dada antecipadamente por meio de uma função custo. 
+
+### MUITOS INPUTS E OUTPUTS
+
+Muitas firmas usam múltiplos inputs para produzir múltiplos outputs. Se podemos combinar os inputs em um significativo e agregado input, custos por exemplo, e todos os outputs em um input significativo e agregado, receita por exemplo, então podemos usar um único indicador como anteriormente.
+
+Infelizmente, tais agregações não são frequentemente possíveis. Pense em um hospital usando médicos e enfermeiros para produzir cirurgias de joelho e coração. A agregação de diferentes tratamentos é certamente controvérsia, mas também a agregação de inputs pode ser problemática. 
+
+Também, economistas frequentemente abstêm-se de medir a utilidade dos sistemas (sociais), uma vez que envolve problemas delicados de ponderar a utilidade dos indivíduos. Um sistema pode ser superior a partir de um ponto de vista de alguns indivíduos enquanto outro pode ser superior para outros. 
+
+Na literatura de *benchmarking*, portanto, a ideia de comparar inputs únicos a outpus únicos é abandonada. Reconhece-se que existem várias entradas e saídas e é possível interagir e substituir cada um por outro. Portanto, usamos uma abordagem orientada ao sistema da firma. Uma firma é vista como uma transformadora de recursos em produtos e serviços. A transformação é afetada por variáveis não controladas assim como habilidades e esforços não observáveis na organização. A ideia é agora mensurar os inputs, os outpus e as variáveis não controladas e ter uma ideia das características gerenciais não mensuráveis, as habilidades e esforços como ilustrado na figura 1.7
+
+![systems_view](https://cloud.githubusercontent.com/assets/7033078/6567884/b2404770-c6ad-11e4-9980-cdb0042c1006.png)
+
+Nas avaliações, iremos tentar explicar todos os insumos, todos os outputs e todos os fatores exógenos simultaneamente. Apenas esta maneira pode evitar as limitações de fazer avaliações parciais.
+
+A visão sistêmica, contudo, faz comparações mais complicadas uma vez que temos que trabalhar com múltiplas dimensões e firmas podem ser boas em algumas dimensões e ruins em outras. Deixe-nos considerar alguns exemplos. No caso de dois inputs podemos desenhar a isoquanta dos inputs para dados outputs e com dois outputs podemos desenhar a isoquanta dos outputs ou fronteira dos outputs para dados inputs como na figura 1.8
+
+![meansuring_farell_efficiency](https://cloud.githubusercontent.com/assets/7033078/6567952/a0ebbdc8-c6ae-11e4-82cd-354048ef561b.png)
+
+É claro em ambos os casos que a firma é ineficiente. É possível economizar inputs e ainda produzir a mesma quantidade de ouptus uma vez que existem pontos ao sudeste de *x* que estão ainda acima na isoquanta de input. Da mesma forma, é possível expandir os produtos e serviços representados por *y* dado que existem pontos ao nordeste de *y* que estão ainda abaixo da isoquanta de output. Em outras palavras, existem muitas possibilidades para melhorar e a questão é como sumarizar estas possibilidades. 
+
