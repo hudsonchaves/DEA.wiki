@@ -132,3 +132,26 @@ A visão sistêmica, contudo, faz comparações mais complicadas uma vez que tem
 
 É claro em ambos os casos que a firma é ineficiente. É possível economizar inputs e ainda produzir a mesma quantidade de ouptus uma vez que existem pontos ao sudeste de *x* que estão ainda acima na isoquanta de input. Da mesma forma, é possível expandir os produtos e serviços representados por *y* dado que existem pontos ao nordeste de *y* que estão ainda abaixo da isoquanta de output. Em outras palavras, existem muitas possibilidades para melhorar e a questão é como sumarizar estas possibilidades. 
 
+### DE EFICÁCIA À EFICIÊNCIA
+
+Para sumarizar a discussão, ferramentas modernas de *benchmarking* aborda dois problemas fundamentais em avaliações práticas. A falta de informação clara da preferência ou prioridade é tratada por meio da movimentação de eficácia para eficiência e a falta de informação a priori sobre a tecnologia é tratada tornando fraca ou flexível as hipóteses a priori, através da estimação da fronteira de tecnologia e pela avaliação da eficiência relativa à fronteira estimada (melhores práticas).
+
+Uma ilustração disto é feita na figura 1.9, abaixo. Aqui, consideramos hospitais que usam os mesmos recursos para produzir diferentes combinações de cirurgias. Os dados viáveis em um dado contexto é portanto, representado pelos pontos. Agora, como podemos avaliar um dado hospital, digamos, o hospital A. Idealmente, gostaríamos de avaliar a eficácia como anteriormente  
+
+![a_hospital_example](https://cloud.githubusercontent.com/assets/7033078/6588816/ef5f26c6-c775-11e4-9890-34b3553db95e.png)
+
+Contudo, isso não é possível em função de U e T não serem conhecidos. A falta de informação sobre U é tratada focando sobre eficiência e não em eficácia. Assim, perguntamos quanto poderíamos ter proporcionalmente expandido A dentro do conjunto tecnológico T.
+
+![equation_6](https://cloud.githubusercontent.com/assets/7033078/6588842/78a804a2-c776-11e4-86d8-062f539a074c.png)
+
+Aqui, é possível que A é projetado no ponto FA. Na realidade, também não conhecemos T e aproximamos T por algum conjunto T<sob>*</sob> determinado a partir da performance de outros hospitais. Na figura 1.9 temos usado a tradicional hipótese de *free disposability* e convexidade. Agora, mensuramos a eficiência usando a tecnologia estimada assim como nosso *benchmark*. Chamamos isto de eficiência relativa uma vez que ela é a eficiência relativa a outros hospitais na amostra e não relativa a alguma norma absoluta de T, isto é,
+
+![equation_7](https://cloud.githubusercontent.com/assets/7033078/6588933/86550c2a-c777-11e4-8923-a90ae0f83d8d.png)
+
+Agora, A é projetado no ponto FA. Também, F>-F, isto é, a eficiência relativa é maior do que a eficiência absoluta. Isto reflete que os padrões de desempenho relativo são mais fáceis de fazer jus do que o absoluto. Podemos também dizer que lidamos com a falta de informação sobre a verdadeira tecnologia T adotando uma abordagem preventiva para a estimação da tecnologia que por sua vez leva a uma estimação precavida da eficiência.
+
+Uma grande parte deste livro foca sobre esses dois passos. Vamos procurar diferentes maneiras para estimar a eficiência em oposição à eficácia e vamos olhar para diferentes maneiras para estimar a tecnologia a partir da performance observada. Cobrimos com mais profundidade os conceitos básicos da estimação da tecnologia no capitulo 3 e a base da mensuração de eficiência no capitulo 2. Então, mudamos para métodos mais avançados de estimação de fronteiras e aplicações nos capítulos subsequentes. Uma primeira revisão das abordagens mais avançadas de estimação de fronteiras é apresentado na próxima seção.
+
+
+
+
