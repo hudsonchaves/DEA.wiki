@@ -40,6 +40,29 @@ O foco sobre eficiência é também conveniente a partir de uma **perspectiva ap
 
 ### EFICIÊNCIA DE FARELL
 
+A abordagem mais amplamente utilizada para mensurar o grau de eficiência em um cenário com múltiplos inputs e outpus é a estratégia sugerida por Debreu e Farell que é referida por eficiência de Farell. A ideia é perguntar se é possível reduzir o input sem qualquer alteração no output. Buscando processar múltiplos inputs e outputs de uma maneira simples, olhamos para uma redução proporcional de todos os inputs. 
+
+A eficiência de Farell baseada em input ou apenas eficiência de input de um plano (x,y) relativo à tecnologia T é definida como abaixo, onde ela é a proporção que reduz ao máximo todos os inputs de modo que seja possível produzir *y*:
+
+![definition_3](https://cloud.githubusercontent.com/assets/7033078/6657839/4d2aa460-cb36-11e4-86cb-bd69c07fb915.png)
+
+Assim, *E=0.8* indica que poderíamos ter poupado 20% de todos os inputs e ainda produzir os mesmos outputs. Da mesma forma, a eficiência de Farrell baseada em output ou eficiência de output é definida como abaixo, onde ela é a proporção que expande ao máximo todos os outputs de modo que seja possível continuar usando os inputs dados, *x*.
+
+![definition_4](https://cloud.githubusercontent.com/assets/7033078/6657887/6174e6aa-cb37-11e4-873d-086661753b5f.png)
+
+Assim, *F=1.3* sugere que poderíamos expandir o output em 30% sem gastar recursos adicionais. Um exemplo em escala pequena deste conceito usando um input e um output é mostrado na figura 2.2 onde vemos que é possível reduzir o input *x* sem perder output e que podemos aumentar o output *y* sem usar mais recursos. Portanto, temos:
+
+![farrell_efficiency](https://cloud.githubusercontent.com/assets/7033078/6657929/22783294-cb38-11e4-82f4-e5eae8ccce54.png)
+
+![definition_5](https://cloud.githubusercontent.com/assets/7033078/6657935/47a0dabc-cb38-11e4-81bf-b57fa837e7a9.png)
+
+A figura 2.3 ilustra como a eficiência Farrell é calculada quando existem dois inputs e dois outputs. No lado esquerdo do painel, mostramos a isoquanta de input correspondente ao nível de output *y* que nossa firma está produzindo. No lado direito do painel, mostramos a isoquanta de output correspondente aos inputs *x* que nossa firma está usando. 
+
+A redução e expansão proporcional corresponde a movimentos ao longo da linha tracejada nos dois painéis. Eficiência de input é portanto, calculada como o menor número *E* que podemos multiplicar *x* e permanecer sobre ou acima da isoquanta. Por outro lado, eficiência de output é calculada como o maior número *F* que podemos multiplicar *y* e permanecer abaixo ou na isoquanta de output. Para inputs acima e sobre a isoquanta de input e outputs abaixo e sobre a isoquanta de output, temos que *E<=1* e *F>=1*. Quanto menor é *E* e maior é *F*, menos eficiente é a firma. 
+
+![farrell_efficiency_graph](https://cloud.githubusercontent.com/assets/7033078/6657978/7593e904-cb39-11e4-9fdf-8a520b84ead1.png)
+
+
 
 
 
