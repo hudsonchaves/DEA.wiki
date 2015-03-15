@@ -1,5 +1,3 @@
-### INTRODUÇÃO
-
 A escassez de recursos na economia torna importante a avaliação de eficiência e produtividade nas organizações públicas e privadas. Para tanto, diversos estudos tem utilizado o método DEA em análises de eficiência relativa. Os resultados da aplicação do método fornecem vários indicadores úteis para a melhoria da gestão, tais como a produção de escores de eficiência relativa, a identificação de pontos de ineficiência e as mudanças necessárias no uso de insumos e a identificação das unidades produtivas que servem de referência (*benchmark*) para as demais.
 
 O modelo DEA foi criado por Charnes, Cooper e Rhodes (1978), sendo posteriormente estendido por uma série de autores, destacando-se a contribuição de Banker, Charnes e Cooper (1984). O modelo utiliza técnicas como programação matemática, que pode lidar com um grande número de variáveis e restrições. 
