@@ -13,3 +13,7 @@ Na busca destes objetivos, geralmente assumiremos que a tecnologia é dada. Foca
 ```tex
 \sum_{x=0}^n f(x)
 ```
+
+\begin{equation}
+ a^2+b^2=c^2
+\end{equation}
