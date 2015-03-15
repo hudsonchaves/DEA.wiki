@@ -62,6 +62,26 @@ A redução e expansão proporcional corresponde a movimentos ao longo da linha 
 
 ![farrell_efficiency_graph](https://cloud.githubusercontent.com/assets/7033078/6657978/7593e904-cb39-11e4-9fdf-8a520b84ead1.png)
 
+### EXEMPLO NUMÉRICO
+
+Para melhor entender a lógica da medida de Farrell, considere um exemplo em que a tecnologia *T* é formada usando *free disposability* sobre as quatro firmas da parte superior da tabela 2.1. Por isso, queremos dizer que qualquer plano de produção dominado por um de nossos planos observados é viável. Estamos interessados em avaliar nossa firma como dado na última linha.
+
+![table2_1](https://cloud.githubusercontent.com/assets/7033078/6658004/491006fa-cb3a-11e4-8918-7381b554ea6b.png)
+
+Agora, precisamos olhar para as firmas que estão usando menos input para produzir mais output do que nossa firma. Em relação a input, apenas as firmas 1 e 2 porque as firmas 3 e 4 usam muito mais do input *B*. Ao mesmo tempo, vemos que a firma 1 não está produzindo o suficiente do output *C*, mas que a firma 2 produz bastante de ambos os outputs. Assim, a firma 2 é realmente a única firma que podemos comparar como dominante.
+
+Agora, considere a eficiência de input de nossa firma comparada com a da firma 2. Vimos que comparado à firma 2, nossa firma poderia reduzir o input *A* com um fator de 20/30 e input *B* com um fator 10/20. Porque ela diminuiu em ambas as dimensões, o fator de redução mais viável é 20/30. Portanto, 
+
+![definition_6](https://cloud.githubusercontent.com/assets/7033078/6658031/73af6558-cb3b-11e4-8007-8eaded3e50f4.png)
+
+De uma maneira similar, temos que em termos do output *C*, nossa firma poderia expandir com um fator *40/36* até imitar a firma 2, e em termos do output *D*, ela poderia expandir com um fator 20/10. Novamente, porque estamos olhando para a maior expansão possível que trabalha em todas as dimensões de output, devemos estabelecer uma expansão de 40/36, isto é,
+
+![definition_7](https://cloud.githubusercontent.com/assets/7033078/6658057/f7be7c3a-cb3b-11e4-8359-d268882feb95.png)
+
+Esses resultados são ilustrados na figura 2.4 onde podemos ver que do lado do input, é o input *A* obrigatório, enquanto, do lado do output, o output *C* se torna o limitante de produto.
+
+![illustration_of_numerical_example](https://cloud.githubusercontent.com/assets/7033078/6658065/70237c02-cb3c-11e4-9388-8d640520e17f.png)
+
 
 
 
