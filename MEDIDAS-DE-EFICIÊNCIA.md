@@ -8,4 +8,8 @@ Ainda, vários desses conceitos podem ser operacionalizados em diferentes maneir
 
 ### DEFINIÇÃO
 
-Na busca destes objetivos, geralmente assumiremos que a tecnologia é dada. Focamos sobre uma dada firma e podemos descrever da seguinte maneira: uma firma **k** usa **m** inputs --- \\({e}^{i\pi }+1=0\\)---
+Na busca destes objetivos, geralmente assumiremos que a tecnologia é dada. Focamos sobre uma dada firma e podemos descrever da seguinte maneira: uma firma **k** usa **m** inputs 
+
+```tex
+\sum_{x=0}^n f(x)
+```
