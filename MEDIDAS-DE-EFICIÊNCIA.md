@@ -8,4 +8,4 @@ Ainda, vários desses conceitos podem ser operacionalizados em diferentes maneir
 
 ### DEFINIÇÃO
 
-Na busca destes objetivos, geralmente assumiremos que a tecnologia é dada. Focamos sobre uma dada firma e podemos descrever da seguinte maneira: uma firma **k** usa **m** inputs $\frac{1}{n} \sum_{i=1}{n} x_{i}$
+Na busca destes objetivos, geralmente assumiremos que a tecnologia é dada. Focamos sobre uma dada firma e podemos descrever da seguinte maneira: uma firma **k** usa **m** inputs \\[ {x}_{1,2}=\frac{-b\pm \sqrt{{b}^{2}-4ac}}{2a} \\]
