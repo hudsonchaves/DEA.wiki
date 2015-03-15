@@ -8,8 +8,8 @@ Ainda, vários desses conceitos podem ser operacionalizados em diferentes maneir
 
 ### DEFINIÇÃO
 
-Na busca destes objetivos, geralmente assumiremos que a tecnologia é dada. Focamos sobre uma dada firma e podemos descrever da seguinte maneira: uma firma **k** usa **m** inputs 
+Na busca destes objetivos, geralmente assumiremos que a tecnologia é dada. Focamos sobre uma dada firma e podemos descrever da seguinte maneira: uma firma **k** usa **m** inputs para produzir **n** outputs. O conjunto de planos de produção factível ou combinações de input-output viáveis para a firma **k** é dado pela tecnologia ou conjunto de possibilidades de produção **T**:
 
-```tex
-\sum_{x=0}^n f(x)
-```
+
+
+
